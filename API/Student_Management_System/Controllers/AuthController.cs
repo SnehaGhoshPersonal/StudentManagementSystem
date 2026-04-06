@@ -19,13 +19,7 @@ public class AuthController : ControllerBase
     [HttpPost("login")]
     public IActionResult Login(LoginRequest request)
     {
-        //if (request.Username == "admin" && request.Password == "password")
-        //{
-        //    var token = _tokenService.GenerateToken(request.Username);
-        //    return Ok(new { Token = token });
-        //}
-
-        //return Unauthorized();
+       
         var admin = _dbContext.Admins
         .FirstOrDefault(x => x.Username == request.Username
                           && x.Password == request.Password);
