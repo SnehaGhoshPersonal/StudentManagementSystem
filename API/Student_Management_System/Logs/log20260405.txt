@@ -1,0 +1,89 @@
+2026-04-05 23:17:39.793 +05:30 [INF] User profile is available. Using 'C:\Users\sneha\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-05 23:17:41.553 +05:30 [INF] Now listening on: https://localhost:7252
+2026-04-05 23:17:41.557 +05:30 [INF] Now listening on: http://localhost:5150
+2026-04-05 23:17:41.714 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-05 23:17:41.716 +05:30 [INF] Hosting environment: Development
+2026-04-05 23:17:41.718 +05:30 [INF] Content root path: C:\Study\AngularApi\API\Student_Management_System
+2026-04-05 23:17:43.637 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-05 23:17:45.062 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-05 23:17:45.062 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-05 23:17:45.119 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 1497.9158ms
+2026-04-05 23:17:45.175 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 111.4779ms
+2026-04-05 23:17:45.643 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 581.6199ms
+2026-04-05 23:17:45.742 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-05 23:17:45.854 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 111.6219ms
+2026-04-05 23:18:09.351 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/Auth/login - application/json 51
+2026-04-05 23:18:09.628 +05:30 [INF] Executing endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-05 23:18:09.690 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Student_Management_System.Models.LoginRequest) on controller AuthController (Student_Management_System).
+2026-04-05 23:18:09.904 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-05 23:18:09.926 +05:30 [INF] Executed action AuthController.Login (Student_Management_System) in 218.4686ms
+2026-04-05 23:18:09.934 +05:30 [INF] Executed endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-05 23:18:09.937 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/Auth/login - 200 null application/json; charset=utf-8 594.5374ms
+2026-04-05 23:18:35.195 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-05 23:18:35.420 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-05 23:18:35.454 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-05 23:18:35.955 +05:30 [INF] Fetching students
+2026-04-05 23:18:45.416 +05:30 [INF] Executed DbCommand (189ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-05 23:18:46.855 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-05 23:18:47.146 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 11684.7721ms
+2026-04-05 23:18:47.241 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-05 23:18:47.301 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 12104.8929ms
+2026-04-05 23:20:46.592 +05:30 [INF] Request starting HTTP/2 PUT https://localhost:7252/api/StudentManagementSystem/3fa85f64-5717-4562-b3fc-2c963f66afa6 - application/json 133
+2026-04-05 23:20:46.622 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.Update (Student_Management_System)'
+2026-04-05 23:20:46.641 +05:30 [INF] Route matched with {action = "Update", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, Student_Management_System.Models.Domain.Student) on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-05 23:20:47.479 +05:30 [INF] Executed DbCommand (371ms) [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+WHERE [s].[Id] = @__get_Item_0
+2026-04-05 23:20:47.757 +05:30 [INF] Executed DbCommand (66ms) [Parameters=[@p5='?' (DbType = Guid), @p0='?' (DbType = Int32), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Students] SET [Age] = @p0, [Course] = @p1, [CreatedDate] = @p2, [Email] = @p3, [Name] = @p4
+OUTPUT 1
+WHERE [Id] = @p5;
+2026-04-05 23:20:47.780 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.Domain.Student'.
+2026-04-05 23:20:47.785 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.Update (Student_Management_System) in 1131.6996ms
+2026-04-05 23:20:47.788 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.Update (Student_Management_System)'
+2026-04-05 23:20:47.790 +05:30 [INF] Request finished HTTP/2 PUT https://localhost:7252/api/StudentManagementSystem/3fa85f64-5717-4562-b3fc-2c963f66afa6 - 200 null application/json; charset=utf-8 1197.6666ms
+2026-04-05 23:21:03.586 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-05 23:21:03.596 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-05 23:21:03.606 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-05 23:21:03.612 +05:30 [INF] Fetching students
+2026-04-05 23:21:03.671 +05:30 [INF] Executed DbCommand (9ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-05 23:21:03.676 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-05 23:21:03.679 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 68.8399ms
+2026-04-05 23:21:03.685 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-05 23:21:03.687 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 111.2374ms
+2026-04-05 23:21:14.050 +05:30 [INF] Request starting HTTP/2 DELETE https://localhost:7252/api/StudentManagementSystem/3fa85f64-5717-4562-b3fc-2c963f66afa6 - null null
+2026-04-05 23:21:14.054 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.Delete (Student_Management_System)'
+2026-04-05 23:21:14.061 +05:30 [INF] Route matched with {action = "Delete", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Delete(System.Guid) on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-05 23:21:14.074 +05:30 [INF] Deleting student
+2026-04-05 23:21:14.103 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+WHERE [s].[Id] = @__get_Item_0
+2026-04-05 23:21:14.174 +05:30 [INF] Executed DbCommand (20ms) [Parameters=[@p0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+DELETE FROM [Students]
+OUTPUT 1
+WHERE [Id] = @p0;
+2026-04-05 23:21:14.191 +05:30 [INF] Executing StatusCodeResult, setting HTTP status code 200
+2026-04-05 23:21:14.193 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.Delete (Student_Management_System) in 128.2336ms
+2026-04-05 23:21:14.195 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.Delete (Student_Management_System)'
+2026-04-05 23:21:14.198 +05:30 [INF] Request finished HTTP/2 DELETE https://localhost:7252/api/StudentManagementSystem/3fa85f64-5717-4562-b3fc-2c963f66afa6 - 200 0 null 148.0421ms
+2026-04-05 23:21:25.906 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-05 23:21:25.912 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-05 23:21:25.914 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-05 23:21:25.917 +05:30 [INF] Fetching students
+2026-04-05 23:21:25.930 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-05 23:21:25.941 +05:30 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-05 23:21:25.957 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 40.1853ms
+2026-04-05 23:21:25.960 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-05 23:21:25.963 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 56.9987ms

@@ -1,0 +1,873 @@
+2026-04-06 00:30:23.417 +05:30 [INF] User profile is available. Using 'C:\Users\sneha\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-06 00:30:24.750 +05:30 [INF] Now listening on: https://localhost:7252
+2026-04-06 00:30:24.756 +05:30 [INF] Now listening on: http://localhost:5150
+2026-04-06 00:30:24.937 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-06 00:30:24.945 +05:30 [INF] Hosting environment: Development
+2026-04-06 00:30:24.947 +05:30 [INF] Content root path: C:\Study\AngularApi\API\Student_Management_System
+2026-04-06 00:30:27.433 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-06 00:30:28.394 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 1016.8348ms
+2026-04-06 00:30:28.421 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-06 00:30:28.439 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-06 00:30:28.525 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 86.8548ms
+2026-04-06 00:30:28.675 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 253.7453ms
+2026-04-06 00:30:28.763 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-06 00:30:28.840 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 77.7672ms
+2026-04-06 00:30:45.907 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - null null
+2026-04-06 00:30:46.221 +05:30 [INF] Executing endpoint '405 HTTP Method Not Supported'
+2026-04-06 00:30:46.227 +05:30 [INF] Executed endpoint '405 HTTP Method Not Supported'
+2026-04-06 00:30:46.230 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - 405 0 null 323.0524ms
+2026-04-06 00:33:52.615 +05:30 [INF] User profile is available. Using 'C:\Users\sneha\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-06 00:33:53.503 +05:30 [INF] Now listening on: https://localhost:7252
+2026-04-06 00:33:53.506 +05:30 [INF] Now listening on: http://localhost:5150
+2026-04-06 00:33:53.747 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-06 00:33:53.750 +05:30 [INF] Hosting environment: Development
+2026-04-06 00:33:53.753 +05:30 [INF] Content root path: C:\Study\AngularApi\API\Student_Management_System
+2026-04-06 00:33:54.651 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-06 00:33:55.474 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 839.458ms
+2026-04-06 00:33:55.536 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-06 00:33:55.537 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-06 00:33:55.567 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 32.2059ms
+2026-04-06 00:33:55.818 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 281.788ms
+2026-04-06 00:33:55.934 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-06 00:33:55.986 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 51.5148ms
+2026-04-06 00:34:06.372 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - null null
+2026-04-06 00:34:06.393 +05:30 [INF] CORS policy execution successful.
+2026-04-06 00:34:06.397 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - 204 null null 25.1375ms
+2026-04-06 00:34:06.403 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/Auth/login - application/json 42
+2026-04-06 00:34:06.419 +05:30 [INF] CORS policy execution successful.
+2026-04-06 00:34:06.664 +05:30 [INF] Executing endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 00:34:06.729 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Student_Management_System.Models.LoginRequest) on controller AuthController (Student_Management_System).
+2026-04-06 00:34:06.926 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 00:34:06.961 +05:30 [INF] Executed action AuthController.Login (Student_Management_System) in 221.5608ms
+2026-04-06 00:34:06.964 +05:30 [INF] Executed endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 00:34:06.967 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/Auth/login - 200 null application/json; charset=utf-8 564.2188ms
+2026-04-06 00:34:07.000 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 00:34:07.005 +05:30 [INF] CORS policy execution successful.
+2026-04-06 00:34:07.007 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 8.4535ms
+2026-04-06 00:34:07.018 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 00:34:07.030 +05:30 [INF] CORS policy execution successful.
+2026-04-06 00:34:07.260 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 00:34:07.284 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 00:34:07.846 +05:30 [INF] Fetching students
+2026-04-06 00:34:17.146 +05:30 [INF] Executed DbCommand (172ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 00:34:17.355 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 00:34:17.391 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 10101.1962ms
+2026-04-06 00:34:17.394 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 00:34:17.425 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 10407.4722ms
+2026-04-06 00:36:21.774 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 00:36:21.799 +05:30 [INF] CORS policy execution successful.
+2026-04-06 00:36:21.808 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 54.8163ms
+2026-04-06 00:36:21.813 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 00:36:21.829 +05:30 [INF] CORS policy execution successful.
+2026-04-06 00:36:21.852 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 00:36:21.859 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 00:36:21.878 +05:30 [INF] Fetching students
+2026-04-06 00:36:22.029 +05:30 [INF] Executed DbCommand (62ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 00:36:22.037 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 00:36:22.045 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 182.5777ms
+2026-04-06 00:36:22.048 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 00:36:22.051 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 239.0828ms
+2026-04-06 00:37:03.474 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 00:37:03.520 +05:30 [INF] CORS policy execution successful.
+2026-04-06 00:37:03.522 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 50.7878ms
+2026-04-06 00:37:03.526 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 00:37:03.539 +05:30 [INF] CORS policy execution successful.
+2026-04-06 00:37:03.545 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 00:37:03.547 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 00:37:03.555 +05:30 [INF] Fetching students
+2026-04-06 00:37:03.653 +05:30 [INF] Executed DbCommand (25ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 00:37:03.657 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 00:37:03.660 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 108.9081ms
+2026-04-06 00:37:03.667 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 00:37:03.670 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 145.5496ms
+2026-04-06 00:40:11.313 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 00:40:11.462 +05:30 [INF] CORS policy execution successful.
+2026-04-06 00:40:11.481 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 395.0356ms
+2026-04-06 00:40:11.487 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 00:40:11.542 +05:30 [INF] CORS policy execution successful.
+2026-04-06 00:40:11.644 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 00:40:11.658 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 00:40:11.683 +05:30 [INF] Fetching students
+2026-04-06 00:40:13.635 +05:30 [INF] Executed DbCommand (1,886ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 00:40:13.752 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 00:40:13.768 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 2104.4048ms
+2026-04-06 00:40:13.794 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 00:40:13.799 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 2315.814ms
+2026-04-06 00:57:27.088 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 00:57:27.618 +05:30 [INF] CORS policy execution successful.
+2026-04-06 00:57:27.634 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 00:57:27.644 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 633.8115ms
+2026-04-06 00:57:27.649 +05:30 [INF] CORS policy execution successful.
+2026-04-06 00:57:27.754 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 00:57:27.782 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 00:57:27.873 +05:30 [INF] Fetching students
+2026-04-06 00:57:29.013 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 00:57:29.056 +05:30 [INF] CORS policy execution successful.
+2026-04-06 00:57:29.069 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 00:57:29.075 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 00:57:29.081 +05:30 [INF] Fetching students
+2026-04-06 00:57:31.784 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 00:57:31.784 +05:30 [INF] Executed DbCommand (48ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 00:57:31.952 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 00:57:31.952 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 00:57:31.982 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 2897.7221ms
+2026-04-06 00:57:32.027 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 00:57:32.031 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 3017.9848ms
+2026-04-06 00:57:32.097 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 4292.6847ms
+2026-04-06 00:57:32.100 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 00:57:32.104 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 499 null application/json; charset=utf-8 4474.3423ms
+2026-04-06 01:00:46.566 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 01:00:46.701 +05:30 [INF] CORS policy execution successful.
+2026-04-06 01:00:46.764 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 431.9383ms
+2026-04-06 01:00:46.773 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 01:00:46.807 +05:30 [INF] CORS policy execution successful.
+2026-04-06 01:00:47.016 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 01:00:47.049 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 01:00:47.097 +05:30 [INF] Fetching students
+2026-04-06 01:00:47.619 +05:30 [INF] Executed DbCommand (444ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 01:00:47.676 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 01:00:47.690 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 630.3968ms
+2026-04-06 01:00:47.697 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 01:00:47.712 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 941.4926ms
+2026-04-06 01:01:30.819 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 01:01:30.877 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-04-06 01:01:30.952 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-04-06 01:01:30.955 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 401 0 null 136.2305ms
+2026-04-06 01:01:46.948 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/Auth/login - application/json 51
+2026-04-06 01:01:46.954 +05:30 [INF] CORS policy execution failed.
+2026-04-06 01:01:46.959 +05:30 [INF] Request origin https://localhost:7252 does not have permission to access the resource.
+2026-04-06 01:01:46.963 +05:30 [INF] Executing endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 01:01:46.965 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Student_Management_System.Models.LoginRequest) on controller AuthController (Student_Management_System).
+2026-04-06 01:01:47.045 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 01:01:47.048 +05:30 [INF] Executed action AuthController.Login (Student_Management_System) in 79.1511ms
+2026-04-06 01:01:47.051 +05:30 [INF] Executed endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 01:01:47.053 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/Auth/login - 200 null application/json; charset=utf-8 105.6644ms
+2026-04-06 01:02:04.654 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 01:02:04.664 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 01:02:04.667 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 01:02:04.672 +05:30 [INF] Fetching students
+2026-04-06 01:02:04.751 +05:30 [INF] Executed DbCommand (67ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 01:02:04.760 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 01:02:04.767 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 96.5663ms
+2026-04-06 01:02:04.770 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 01:02:04.773 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 118.6961ms
+2026-04-06 01:02:59.901 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 01:02:59.926 +05:30 [INF] CORS policy execution successful.
+2026-04-06 01:02:59.933 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 32.0677ms
+2026-04-06 01:02:59.936 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/StudentManagementSystem - application/json 128
+2026-04-06 01:02:59.944 +05:30 [INF] CORS policy execution successful.
+2026-04-06 01:02:59.954 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System)'
+2026-04-06 01:03:00.053 +05:30 [INF] Route matched with {action = "AddNew", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddNew(Student_Management_System.Models.Domain.Student) on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 01:03:00.213 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-04-06 01:03:00.377 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System) in 319.73ms
+2026-04-06 01:03:00.380 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System)'
+2026-04-06 01:03:00.400 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/StudentManagementSystem - 400 null application/problem+json; charset=utf-8 460.8846ms
+2026-04-06 01:03:04.881 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/StudentManagementSystem - application/json 128
+2026-04-06 01:03:04.886 +05:30 [INF] CORS policy execution successful.
+2026-04-06 01:03:04.889 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System)'
+2026-04-06 01:03:04.896 +05:30 [INF] Route matched with {action = "AddNew", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddNew(Student_Management_System.Models.Domain.Student) on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 01:03:04.904 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-04-06 01:03:04.907 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System) in 5.9531ms
+2026-04-06 01:03:04.910 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System)'
+2026-04-06 01:03:04.913 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/StudentManagementSystem - 400 null application/problem+json; charset=utf-8 32.126ms
+2026-04-06 06:23:37.094 +05:30 [INF] User profile is available. Using 'C:\Users\sneha\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-06 06:23:39.167 +05:30 [INF] Now listening on: https://localhost:7252
+2026-04-06 06:23:39.169 +05:30 [INF] Now listening on: http://localhost:5150
+2026-04-06 06:23:39.373 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-06 06:23:39.376 +05:30 [INF] Hosting environment: Development
+2026-04-06 06:23:39.378 +05:30 [INF] Content root path: C:\Study\AngularApi\API\Student_Management_System
+2026-04-06 06:23:42.315 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-06 06:23:43.480 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-06 06:23:43.494 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-06 06:23:43.520 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 1259.7289ms
+2026-04-06 06:23:43.543 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 63.62ms
+2026-04-06 06:23:43.786 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 292.4779ms
+2026-04-06 06:23:43.915 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-06 06:23:43.949 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 34.4157ms
+2026-04-06 06:39:38.713 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - null null
+2026-04-06 06:39:38.929 +05:30 [INF] CORS policy execution failed.
+2026-04-06 06:39:38.933 +05:30 [INF] Request origin http://localhost:4200 does not have permission to access the resource.
+2026-04-06 06:39:38.941 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - 204 null null 237.785ms
+2026-04-06 06:39:43.688 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - null null
+2026-04-06 06:39:43.695 +05:30 [INF] CORS policy execution failed.
+2026-04-06 06:39:43.697 +05:30 [INF] Request origin http://localhost:4200 does not have permission to access the resource.
+2026-04-06 06:39:43.700 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - 204 null null 11.5479ms
+2026-04-06 06:43:05.683 +05:30 [INF] User profile is available. Using 'C:\Users\sneha\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-06 06:43:06.236 +05:30 [INF] Now listening on: https://localhost:7252
+2026-04-06 06:43:06.241 +05:30 [INF] Now listening on: http://localhost:5150
+2026-04-06 06:43:06.333 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-06 06:43:06.335 +05:30 [INF] Hosting environment: Development
+2026-04-06 06:43:06.338 +05:30 [INF] Content root path: C:\Study\AngularApi\API\Student_Management_System
+2026-04-06 06:43:07.395 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-06 06:43:07.960 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 582.6579ms
+2026-04-06 06:43:07.996 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-06 06:43:07.996 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-06 06:43:08.047 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 51.1347ms
+2026-04-06 06:43:08.103 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 107.8992ms
+2026-04-06 06:43:08.165 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-06 06:43:08.196 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 31.8844ms
+2026-04-06 06:43:18.678 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - null null
+2026-04-06 06:43:18.694 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:43:18.700 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/Auth/login - 204 null null 21.6125ms
+2026-04-06 06:43:18.706 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/Auth/login - application/json 42
+2026-04-06 06:43:18.716 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:43:18.861 +05:30 [INF] Executing endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 06:43:18.903 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Student_Management_System.Models.LoginRequest) on controller AuthController (Student_Management_System).
+2026-04-06 06:43:19.054 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 06:43:19.102 +05:30 [INF] Executed action AuthController.Login (Student_Management_System) in 189.1799ms
+2026-04-06 06:43:19.105 +05:30 [INF] Executed endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 06:43:19.107 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/Auth/login - 200 null application/json; charset=utf-8 401.721ms
+2026-04-06 06:43:19.122 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:43:19.127 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:43:19.130 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 8.6276ms
+2026-04-06 06:43:19.139 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:43:19.157 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:43:19.349 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:43:19.362 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 06:43:19.665 +05:30 [INF] Fetching students
+2026-04-06 06:43:33.164 +05:30 [INF] Executed DbCommand (72ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 06:43:33.296 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 06:43:33.328 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 13960.5183ms
+2026-04-06 06:43:33.333 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:43:33.352 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 14213.2186ms
+2026-04-06 06:43:46.440 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:43:46.446 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:43:46.448 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 8.1982ms
+2026-04-06 06:43:46.451 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/StudentManagementSystem - application/json 126
+2026-04-06 06:43:46.462 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:43:46.468 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System)'
+2026-04-06 06:43:46.476 +05:30 [INF] Route matched with {action = "AddNew", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddNew(Student_Management_System.Models.Domain.Student) on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 06:43:46.507 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-04-06 06:43:46.542 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System) in 61.2851ms
+2026-04-06 06:43:46.545 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System)'
+2026-04-06 06:43:46.548 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/StudentManagementSystem - 400 null application/problem+json; charset=utf-8 97.0393ms
+2026-04-06 06:47:43.457 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystemController - null null
+2026-04-06 06:47:43.469 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:47:43.471 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystemController - 204 null null 13.444ms
+2026-04-06 06:47:43.643 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystemController - null null
+2026-04-06 06:47:43.665 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:47:43.669 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystemController - 404 0 null 192.6776ms
+2026-04-06 06:47:43.728 +05:30 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7252/api/StudentManagementSystemController, Response status code: 404
+2026-04-06 06:48:52.487 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:48:52.505 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:48:52.506 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 20.4312ms
+2026-04-06 06:48:52.510 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:48:52.519 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:48:52.526 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:48:52.532 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 06:48:52.541 +05:30 [INF] Fetching students
+2026-04-06 06:48:52.760 +05:30 [INF] Executed DbCommand (173ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 06:48:52.768 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 06:48:52.772 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 236.7705ms
+2026-04-06 06:48:52.775 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:48:52.777 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 267.343ms
+2026-04-06 06:49:21.384 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:49:21.394 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:49:21.397 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 14.1674ms
+2026-04-06 06:49:21.400 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/StudentManagementSystem - application/json 127
+2026-04-06 06:49:21.407 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:49:21.408 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System)'
+2026-04-06 06:49:21.411 +05:30 [INF] Route matched with {action = "AddNew", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddNew(Student_Management_System.Models.Domain.Student) on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 06:49:21.419 +05:30 [INF] Executing BadRequestObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ValidationProblemDetails'.
+2026-04-06 06:49:21.421 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System) in 7.3219ms
+2026-04-06 06:49:21.424 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System)'
+2026-04-06 06:49:21.426 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/StudentManagementSystem - 400 null application/problem+json; charset=utf-8 26.4673ms
+2026-04-06 06:55:07.609 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:55:07.619 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:55:07.621 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 12.5067ms
+2026-04-06 06:55:07.628 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:55:07.649 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:55:07.651 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:55:07.653 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 06:55:07.660 +05:30 [INF] Fetching students
+2026-04-06 06:55:08.262 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 06:55:08.268 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 06:55:08.272 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 612.6241ms
+2026-04-06 06:55:08.276 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:55:08.280 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 653.8177ms
+2026-04-06 06:55:42.794 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:55:42.809 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:55:42.812 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 19.0141ms
+2026-04-06 06:55:42.817 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/StudentManagementSystem - application/json 119
+2026-04-06 06:55:42.828 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:55:42.830 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System)'
+2026-04-06 06:55:42.832 +05:30 [INF] Route matched with {action = "AddNew", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddNew(Student_Management_System.Models.Domain.Student) on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 06:55:42.868 +05:30 [INF] Adding student
+2026-04-06 06:55:43.606 +05:30 [INF] Executed DbCommand (390ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (Size = 4000), @p5='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Students] ([Id], [Age], [Course], [CreatedDate], [Email], [Name])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5);
+2026-04-06 06:55:43.642 +05:30 [INF] Executing CreatedResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-06 06:55:43.702 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System) in 866.5009ms
+2026-04-06 06:55:43.707 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.AddNew (Student_Management_System)'
+2026-04-06 06:55:43.709 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/StudentManagementSystem - 201 null application/json; charset=utf-8 893.9833ms
+2026-04-06 06:55:43.721 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:55:43.727 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:55:43.729 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:55:43.731 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 06:55:43.735 +05:30 [INF] Fetching students
+2026-04-06 06:55:43.745 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 06:55:43.750 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 06:55:43.753 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 18.3697ms
+2026-04-06 06:55:43.757 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:55:43.759 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 38.5159ms
+2026-04-06 06:56:46.000 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem/7d615275-5d06-4014-5e7d-08de932971f4 - null null
+2026-04-06 06:56:46.013 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:56:46.016 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem/7d615275-5d06-4014-5e7d-08de932971f4 - 204 null null 16.1933ms
+2026-04-06 06:56:46.020 +05:30 [INF] Request starting HTTP/2 PUT https://localhost:7252/api/StudentManagementSystem/7d615275-5d06-4014-5e7d-08de932971f4 - application/json 173
+2026-04-06 06:56:46.034 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:56:46.037 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.Update (Student_Management_System)'
+2026-04-06 06:56:46.059 +05:30 [INF] Route matched with {action = "Update", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, Student_Management_System.Models.Domain.Student) on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 06:56:46.483 +05:30 [INF] Executed DbCommand (116ms) [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+WHERE [s].[Id] = @__get_Item_0
+2026-04-06 06:56:46.588 +05:30 [INF] Executed DbCommand (81ms) [Parameters=[@p5='?' (DbType = Guid), @p0='?' (DbType = Int32), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Students] SET [Age] = @p0, [Course] = @p1, [CreatedDate] = @p2, [Email] = @p3, [Name] = @p4
+OUTPUT 1
+WHERE [Id] = @p5;
+2026-04-06 06:56:46.598 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-06 06:56:46.601 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.Update (Student_Management_System) in 538.5199ms
+2026-04-06 06:56:46.605 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.Update (Student_Management_System)'
+2026-04-06 06:56:46.607 +05:30 [INF] Request finished HTTP/2 PUT https://localhost:7252/api/StudentManagementSystem/7d615275-5d06-4014-5e7d-08de932971f4 - 200 null application/json; charset=utf-8 588.3466ms
+2026-04-06 06:56:46.614 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:56:46.621 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:56:46.623 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 9.4364ms
+2026-04-06 06:56:46.628 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:56:46.635 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:56:46.636 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:56:46.639 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 06:56:46.643 +05:30 [INF] Fetching students
+2026-04-06 06:56:46.650 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 06:56:46.655 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 06:56:46.660 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 17.0099ms
+2026-04-06 06:56:46.663 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:56:46.665 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 38.1422ms
+2026-04-06 06:57:14.149 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem/7d615275-5d06-4014-5e7d-08de932971f4 - null null
+2026-04-06 06:57:14.162 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:57:14.163 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem/7d615275-5d06-4014-5e7d-08de932971f4 - 204 null null 14.1673ms
+2026-04-06 06:57:14.166 +05:30 [INF] Request starting HTTP/2 PUT https://localhost:7252/api/StudentManagementSystem/7d615275-5d06-4014-5e7d-08de932971f4 - application/json 173
+2026-04-06 06:57:14.173 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:57:14.175 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.Update (Student_Management_System)'
+2026-04-06 06:57:14.178 +05:30 [INF] Route matched with {action = "Update", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, Student_Management_System.Models.Domain.Student) on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 06:57:14.190 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+WHERE [s].[Id] = @__get_Item_0
+2026-04-06 06:57:14.200 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[@p5='?' (DbType = Guid), @p0='?' (DbType = Int32), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Students] SET [Age] = @p0, [Course] = @p1, [CreatedDate] = @p2, [Email] = @p3, [Name] = @p4
+OUTPUT 1
+WHERE [Id] = @p5;
+2026-04-06 06:57:14.204 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-06 06:57:14.207 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.Update (Student_Management_System) in 25.5265ms
+2026-04-06 06:57:14.211 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.Update (Student_Management_System)'
+2026-04-06 06:57:14.213 +05:30 [INF] Request finished HTTP/2 PUT https://localhost:7252/api/StudentManagementSystem/7d615275-5d06-4014-5e7d-08de932971f4 - 200 null application/json; charset=utf-8 47.0981ms
+2026-04-06 06:57:14.220 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:57:14.226 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:57:14.228 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 8.2402ms
+2026-04-06 06:57:14.231 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:57:14.238 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:57:14.240 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:57:14.241 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 06:57:14.246 +05:30 [INF] Fetching students
+2026-04-06 06:57:14.251 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 06:57:14.256 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 06:57:14.258 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 12.6561ms
+2026-04-06 06:57:14.262 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:57:14.265 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 33.7956ms
+2026-04-06 06:58:00.606 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:58:00.610 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:58:00.618 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 12.5885ms
+2026-04-06 06:58:00.626 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 06:58:00.698 +05:30 [INF] CORS policy execution successful.
+2026-04-06 06:58:00.726 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:58:00.737 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 06:58:00.744 +05:30 [INF] Fetching students
+2026-04-06 06:58:00.756 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 06:58:00.762 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 06:58:00.765 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 21.5417ms
+2026-04-06 06:58:00.769 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 06:58:00.772 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 149.9005ms
+2026-04-06 07:00:16.447 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem/7d615275-5d06-4014-5e7d-08de932971f4 - null null
+2026-04-06 07:00:16.455 +05:30 [INF] CORS policy execution successful.
+2026-04-06 07:00:16.458 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem/7d615275-5d06-4014-5e7d-08de932971f4 - 204 null null 11.9451ms
+2026-04-06 07:00:16.468 +05:30 [INF] Request starting HTTP/2 PUT https://localhost:7252/api/StudentManagementSystem/7d615275-5d06-4014-5e7d-08de932971f4 - application/json 173
+2026-04-06 07:00:16.477 +05:30 [INF] CORS policy execution successful.
+2026-04-06 07:00:16.481 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.Update (Student_Management_System)'
+2026-04-06 07:00:16.491 +05:30 [INF] Route matched with {action = "Update", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Update(System.Guid, Student_Management_System.Models.Domain.Student) on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 07:00:16.523 +05:30 [INF] Executed DbCommand (7ms) [Parameters=[@__get_Item_0='?' (DbType = Guid)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+WHERE [s].[Id] = @__get_Item_0
+2026-04-06 07:00:16.535 +05:30 [INF] Executed DbCommand (6ms) [Parameters=[@p5='?' (DbType = Guid), @p0='?' (DbType = Int32), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Students] SET [Age] = @p0, [Course] = @p1, [CreatedDate] = @p2, [Email] = @p3, [Name] = @p4
+OUTPUT 1
+WHERE [Id] = @p5;
+2026-04-06 07:00:16.540 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-06 07:00:16.545 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.Update (Student_Management_System) in 50.4779ms
+2026-04-06 07:00:16.548 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.Update (Student_Management_System)'
+2026-04-06 07:00:16.551 +05:30 [INF] Request finished HTTP/2 PUT https://localhost:7252/api/StudentManagementSystem/7d615275-5d06-4014-5e7d-08de932971f4 - 200 null application/json; charset=utf-8 85.2664ms
+2026-04-06 07:00:16.558 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 07:00:16.563 +05:30 [INF] CORS policy execution successful.
+2026-04-06 07:00:16.565 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 7.2012ms
+2026-04-06 07:00:16.569 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 07:00:16.577 +05:30 [INF] CORS policy execution successful.
+2026-04-06 07:00:16.579 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 07:00:16.583 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 07:00:16.589 +05:30 [INF] Fetching students
+2026-04-06 07:00:16.594 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 07:00:16.599 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 07:00:16.623 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 35.2497ms
+2026-04-06 07:00:16.629 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 07:00:16.631 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 62.7436ms
+2026-04-06 07:13:52.213 +05:30 [INF] Executed DbCommand (22ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-06 07:13:52.319 +05:30 [INF] Executed DbCommand (17ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-04-06 07:13:52.323 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-06 07:13:52.325 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-04-06 07:13:52.362 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-04-06 07:13:52.381 +05:30 [INF] Applying migration '20260406014319_AddAdminTable'.
+2026-04-06 07:13:52.449 +05:30 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Admins] (
+    [id] int NOT NULL IDENTITY,
+    [Username] nvarchar(max) NOT NULL,
+    [Password] nvarchar(max) NOT NULL,
+    CONSTRAINT [PK_Admins] PRIMARY KEY ([id])
+);
+2026-04-06 07:13:52.452 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260406014319_AddAdminTable', N'8.0.0');
+2026-04-06 07:33:11.467 +05:30 [INF] User profile is available. Using 'C:\Users\sneha\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-06 07:33:12.445 +05:30 [INF] Now listening on: https://localhost:7252
+2026-04-06 07:33:12.452 +05:30 [INF] Now listening on: http://localhost:5150
+2026-04-06 07:33:12.693 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-06 07:33:12.696 +05:30 [INF] Hosting environment: Development
+2026-04-06 07:33:12.699 +05:30 [INF] Content root path: C:\Study\AngularApi\API\Student_Management_System
+2026-04-06 07:33:13.903 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-06 07:33:15.594 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 1727.5695ms
+2026-04-06 07:33:15.652 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-06 07:33:15.652 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-06 07:33:15.677 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 25.5611ms
+2026-04-06 07:33:15.781 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 130.8296ms
+2026-04-06 07:33:15.953 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-06 07:33:15.982 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 29.299ms
+2026-04-06 07:36:52.481 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-06 07:36:52.525 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 44.4968ms
+2026-04-06 07:36:52.556 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-06 07:36:52.556 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-06 07:36:52.563 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 7.7086ms
+2026-04-06 07:36:52.593 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 37.4814ms
+2026-04-06 07:36:52.877 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-06 07:36:52.904 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 27.931ms
+2026-04-06 07:37:20.320 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-06 07:37:20.336 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 15.3321ms
+2026-04-06 07:37:20.362 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-06 07:37:20.365 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-06 07:37:20.374 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 12.0107ms
+2026-04-06 07:37:20.404 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 40.8716ms
+2026-04-06 07:37:20.550 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-06 07:37:20.567 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 16.5953ms
+2026-04-06 07:37:39.090 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/Admin - application/json 48
+2026-04-06 07:37:39.107 +05:30 [INF] CORS policy execution failed.
+2026-04-06 07:37:39.109 +05:30 [INF] Request origin https://localhost:7252 does not have permission to access the resource.
+2026-04-06 07:37:39.185 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.AdminController.AddNew (Student_Management_System)'
+2026-04-06 07:37:39.227 +05:30 [INF] Route matched with {action = "AddNew", controller = "Admin"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddNew(Student_Management_System.Models.Domain.Admin) on controller Student_Management_System.Controllers.AdminController (Student_Management_System).
+2026-04-06 07:37:39.246 +05:30 [INF] Executed action Student_Management_System.Controllers.AdminController.AddNew (Student_Management_System) in 10.6772ms
+2026-04-06 07:37:39.250 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.AdminController.AddNew (Student_Management_System)'
+2026-04-06 07:37:39.715 +05:30 [ERR] Unable to resolve service for type 'Student_Management_System.Services.Interface.IAdminServices' while attempting to activate 'Student_Management_System.Controllers.AdminController'.
+System.InvalidOperationException: Unable to resolve service for type 'Student_Management_System.Services.Interface.IAdminServices' while attempting to activate 'Student_Management_System.Controllers.AdminController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.GetService(IServiceProvider sp, Type type, Type requiredBy, Boolean hasDefaultValue, Object key)
+   at lambda_method10(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Student_Management_System.CustomMiddleware.GlobalExceptionHandler.InvokeAsync(HttpContext context)
+2026-04-06 07:37:39.826 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/Admin - 500 null application/json 737.5121ms
+2026-04-06 07:37:55.207 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/Admin - application/json 59
+2026-04-06 07:37:55.227 +05:30 [INF] CORS policy execution failed.
+2026-04-06 07:37:55.231 +05:30 [INF] Request origin https://localhost:7252 does not have permission to access the resource.
+2026-04-06 07:37:55.235 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.AdminController.AddNew (Student_Management_System)'
+2026-04-06 07:37:55.239 +05:30 [INF] Route matched with {action = "AddNew", controller = "Admin"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddNew(Student_Management_System.Models.Domain.Admin) on controller Student_Management_System.Controllers.AdminController (Student_Management_System).
+2026-04-06 07:37:55.245 +05:30 [INF] Executed action Student_Management_System.Controllers.AdminController.AddNew (Student_Management_System) in 1.5762ms
+2026-04-06 07:37:55.249 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.AdminController.AddNew (Student_Management_System)'
+2026-04-06 07:37:55.278 +05:30 [ERR] Unable to resolve service for type 'Student_Management_System.Services.Interface.IAdminServices' while attempting to activate 'Student_Management_System.Controllers.AdminController'.
+System.InvalidOperationException: Unable to resolve service for type 'Student_Management_System.Services.Interface.IAdminServices' while attempting to activate 'Student_Management_System.Controllers.AdminController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.GetService(IServiceProvider sp, Type type, Type requiredBy, Boolean hasDefaultValue, Object key)
+   at lambda_method10(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Student_Management_System.CustomMiddleware.GlobalExceptionHandler.InvokeAsync(HttpContext context)
+2026-04-06 07:37:55.285 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/Admin - 500 null application/json 78.744ms
+2026-04-06 07:39:17.716 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-06 07:39:17.761 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 44.5237ms
+2026-04-06 07:39:17.804 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-06 07:39:17.804 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-06 07:39:17.810 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 7.3907ms
+2026-04-06 07:39:17.868 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 64.5341ms
+2026-04-06 07:39:17.977 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-06 07:39:17.997 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 20.534ms
+2026-04-06 07:39:33.610 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/Admin - application/json 59
+2026-04-06 07:39:33.629 +05:30 [INF] CORS policy execution failed.
+2026-04-06 07:39:33.631 +05:30 [INF] Request origin https://localhost:7252 does not have permission to access the resource.
+2026-04-06 07:39:33.640 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.AdminController.AddNew (Student_Management_System)'
+2026-04-06 07:39:33.650 +05:30 [INF] Route matched with {action = "AddNew", controller = "Admin"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddNew(Student_Management_System.Models.Domain.Admin) on controller Student_Management_System.Controllers.AdminController (Student_Management_System).
+2026-04-06 07:39:33.656 +05:30 [INF] Executed action Student_Management_System.Controllers.AdminController.AddNew (Student_Management_System) in 0.979ms
+2026-04-06 07:39:33.660 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.AdminController.AddNew (Student_Management_System)'
+2026-04-06 07:39:33.689 +05:30 [ERR] Unable to resolve service for type 'Student_Management_System.Services.Interface.IAdminServices' while attempting to activate 'Student_Management_System.Controllers.AdminController'.
+System.InvalidOperationException: Unable to resolve service for type 'Student_Management_System.Services.Interface.IAdminServices' while attempting to activate 'Student_Management_System.Controllers.AdminController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.GetService(IServiceProvider sp, Type type, Type requiredBy, Boolean hasDefaultValue, Object key)
+   at lambda_method18(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Student_Management_System.CustomMiddleware.GlobalExceptionHandler.InvokeAsync(HttpContext context)
+2026-04-06 07:39:33.698 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/Admin - 500 null application/json 87.9321ms
+2026-04-06 07:50:12.525 +05:30 [INF] Executed DbCommand (47ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-06 07:50:12.648 +05:30 [INF] Executed DbCommand (23ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-04-06 07:50:12.652 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-04-06 07:50:12.671 +05:30 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-04-06 07:50:12.711 +05:30 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-04-06 07:50:12.730 +05:30 [INF] Applying migration '20260406021947_AddAdminTableAddKey'.
+2026-04-06 07:50:12.766 +05:30 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260406021947_AddAdminTableAddKey', N'8.0.0');
+2026-04-06 07:50:44.926 +05:30 [INF] User profile is available. Using 'C:\Users\sneha\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-06 07:50:45.558 +05:30 [INF] Now listening on: https://localhost:7252
+2026-04-06 07:50:45.560 +05:30 [INF] Now listening on: http://localhost:5150
+2026-04-06 07:50:45.638 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-06 07:50:45.641 +05:30 [INF] Hosting environment: Development
+2026-04-06 07:50:45.643 +05:30 [INF] Content root path: C:\Study\AngularApi\API\Student_Management_System
+2026-04-06 07:50:46.663 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-06 07:50:47.289 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-06 07:50:47.291 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-06 07:50:47.298 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 646.2203ms
+2026-04-06 07:50:47.334 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 46.4821ms
+2026-04-06 07:50:47.411 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 122.9923ms
+2026-04-06 07:50:47.487 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-06 07:50:47.528 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 40.568ms
+2026-04-06 07:51:15.810 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/Admin - application/json 48
+2026-04-06 07:51:15.857 +05:30 [INF] CORS policy execution failed.
+2026-04-06 07:51:15.859 +05:30 [INF] Request origin https://localhost:7252 does not have permission to access the resource.
+2026-04-06 07:51:15.993 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.AdminController.AddNew (Student_Management_System)'
+2026-04-06 07:51:16.033 +05:30 [INF] Route matched with {action = "AddNew", controller = "Admin"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] AddNew(Student_Management_System.Models.Domain.Admin) on controller Student_Management_System.Controllers.AdminController (Student_Management_System).
+2026-04-06 07:51:16.436 +05:30 [INF] Adding admin
+2026-04-06 07:51:19.079 +05:30 [INF] Executed DbCommand (530ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Admins] ([Password], [Username])
+OUTPUT INSERTED.[id]
+VALUES (@p0, @p1);
+2026-04-06 07:51:19.215 +05:30 [INF] Executing CreatedResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[Student_Management_System.Models.Domain.Admin, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-06 07:51:19.231 +05:30 [INF] Executed action Student_Management_System.Controllers.AdminController.AddNew (Student_Management_System) in 3189.1163ms
+2026-04-06 07:51:19.235 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.AdminController.AddNew (Student_Management_System)'
+2026-04-06 07:51:19.255 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/Admin - 201 null application/json; charset=utf-8 3445.6011ms
+2026-04-06 07:51:30.616 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 07:51:30.631 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-04-06 07:51:30.640 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-04-06 07:51:30.643 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 401 0 null 27.7728ms
+2026-04-06 07:51:51.868 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/Auth/login - application/json 48
+2026-04-06 07:51:51.874 +05:30 [INF] CORS policy execution failed.
+2026-04-06 07:51:51.876 +05:30 [INF] Request origin https://localhost:7252 does not have permission to access the resource.
+2026-04-06 07:51:51.879 +05:30 [INF] Executing endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 07:51:51.888 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Student_Management_System.Models.LoginRequest) on controller AuthController (Student_Management_System).
+2026-04-06 07:51:52.652 +05:30 [INF] Executed DbCommand (266ms) [Parameters=[@__request_Username_0='?' (Size = 4000), @__request_Password_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[id], [a].[Password], [a].[Username]
+FROM [Admins] AS [a]
+WHERE [a].[Username] = @__request_Username_0 AND [a].[Password] = @__request_Password_1
+2026-04-06 07:51:52.757 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 07:51:52.762 +05:30 [INF] Executed action AuthController.Login (Student_Management_System) in 870.8884ms
+2026-04-06 07:51:52.765 +05:30 [INF] Executed endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 07:51:52.770 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/Auth/login - 200 null application/json; charset=utf-8 903.0089ms
+2026-04-06 07:52:30.354 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 07:52:30.466 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 07:52:30.472 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 07:52:30.478 +05:30 [INF] Fetching students
+2026-04-06 07:52:30.534 +05:30 [INF] Executed DbCommand (28ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 07:52:30.564 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 07:52:30.598 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 121.7914ms
+2026-04-06 07:52:30.602 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 07:52:30.605 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 251.3661ms
+2026-04-06 07:53:06.320 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-06 07:53:06.358 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 36.5809ms
+2026-04-06 07:53:06.382 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-06 07:53:06.382 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-06 07:53:06.390 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 8.0614ms
+2026-04-06 07:53:06.417 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 35.3409ms
+2026-04-06 07:53:06.565 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-06 07:53:06.584 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.51ms
+2026-04-06 07:53:26.008 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/Auth/login - application/json 48
+2026-04-06 07:53:26.014 +05:30 [INF] CORS policy execution failed.
+2026-04-06 07:53:26.016 +05:30 [INF] Request origin https://localhost:7252 does not have permission to access the resource.
+2026-04-06 07:53:26.019 +05:30 [INF] Executing endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 07:53:26.024 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Student_Management_System.Models.LoginRequest) on controller AuthController (Student_Management_System).
+2026-04-06 07:53:26.063 +05:30 [INF] Executed DbCommand (2ms) [Parameters=[@__request_Username_0='?' (Size = 4000), @__request_Password_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[id], [a].[Password], [a].[Username]
+FROM [Admins] AS [a]
+WHERE [a].[Username] = @__request_Username_0 AND [a].[Password] = @__request_Password_1
+2026-04-06 07:53:26.068 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 07:53:26.073 +05:30 [INF] Executed action AuthController.Login (Student_Management_System) in 44.6836ms
+2026-04-06 07:53:26.076 +05:30 [INF] Executed endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 07:53:26.078 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/Auth/login - 200 null application/json; charset=utf-8 70.4061ms
+2026-04-06 07:53:54.692 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 07:53:54.732 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+ ---> System.ArgumentOutOfRangeException: Specified argument was out of the range of valid values. (Parameter 'IDX10820: Invalid character found in Base64UrlEncoding. Character: '32', Encoding: '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.')
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoding.Decode(String input, Int32 offset, Int32 length, Byte[] output)
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoding.Decode[T](String input, Int32 offset, Int32 length, Func`3 action)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateClaimSet(String rawString, Int32 startIndex, Int32 length, Func`3 action)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   --- End of inner exception stack trace ---
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-04-06 07:53:54.791 +05:30 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-04-06 07:53:54.794 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-04-06 07:53:54.797 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-04-06 07:53:54.800 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 401 0 null 107.9772ms
+2026-04-06 07:54:21.398 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 07:54:21.418 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> System.ArgumentException: IDX14102: Unable to decode the header '[PII of type 'Microsoft.IdentityModel.Logging.SecurityArtifact' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]' as Base64Url encoded string.
+ ---> System.ArgumentOutOfRangeException: Specified argument was out of the range of valid values. (Parameter 'IDX10820: Invalid character found in Base64UrlEncoding. Character: '32', Encoding: '[PII of type 'System.String' is hidden. For more details, see https://aka.ms/IdentityModel/PII.]'.')
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoding.Decode(String input, Int32 offset, Int32 length, Byte[] output)
+   at Microsoft.IdentityModel.Tokens.Base64UrlEncoding.Decode[T](String input, Int32 offset, Int32 length, Func`3 action)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.CreateClaimSet(String rawString, Int32 startIndex, Int32 length, Func`3 action)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   --- End of inner exception stack trace ---
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-04-06 07:54:21.427 +05:30 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-04-06 07:54:21.430 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-04-06 07:54:21.432 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-04-06 07:54:21.435 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 401 0 null 36.9908ms
+2026-04-06 07:55:01.865 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-06 07:55:01.893 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 28.5453ms
+2026-04-06 07:55:01.923 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-06 07:55:01.923 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-06 07:55:01.940 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 17.6606ms
+2026-04-06 07:55:01.953 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 31.1466ms
+2026-04-06 07:55:02.101 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-06 07:55:02.120 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.9526ms
+2026-04-06 07:55:17.032 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/Auth/login - application/json 48
+2026-04-06 07:55:17.037 +05:30 [INF] CORS policy execution failed.
+2026-04-06 07:55:17.039 +05:30 [INF] Request origin https://localhost:7252 does not have permission to access the resource.
+2026-04-06 07:55:17.042 +05:30 [INF] Executing endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 07:55:17.048 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Student_Management_System.Models.LoginRequest) on controller AuthController (Student_Management_System).
+2026-04-06 07:55:17.108 +05:30 [INF] Executed DbCommand (50ms) [Parameters=[@__request_Username_0='?' (Size = 4000), @__request_Password_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[id], [a].[Password], [a].[Username]
+FROM [Admins] AS [a]
+WHERE [a].[Username] = @__request_Username_0 AND [a].[Password] = @__request_Password_1
+2026-04-06 07:55:17.113 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 07:55:17.116 +05:30 [INF] Executed action AuthController.Login (Student_Management_System) in 64.2652ms
+2026-04-06 07:55:17.119 +05:30 [INF] Executed endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 07:55:17.121 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/Auth/login - 200 null application/json; charset=utf-8 89.6131ms
+2026-04-06 07:55:39.119 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 07:55:39.125 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 07:55:39.133 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 07:55:39.137 +05:30 [INF] Fetching students
+2026-04-06 07:55:39.144 +05:30 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 07:55:39.151 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 07:55:39.155 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 18.9941ms
+2026-04-06 07:55:39.159 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 07:55:39.165 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 46.527ms
+2026-04-06 07:59:14.492 +05:30 [INF] User profile is available. Using 'C:\Users\sneha\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-06 07:59:14.999 +05:30 [INF] Now listening on: https://localhost:7252
+2026-04-06 07:59:15.002 +05:30 [INF] Now listening on: http://localhost:5150
+2026-04-06 07:59:15.307 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-06 07:59:15.309 +05:30 [INF] Hosting environment: Development
+2026-04-06 07:59:15.310 +05:30 [INF] Content root path: C:\Study\AngularApi\API\Student_Management_System
+2026-04-06 07:59:15.980 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-06 07:59:16.351 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 381.5813ms
+2026-04-06 07:59:16.564 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-06 07:59:16.564 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-06 07:59:16.625 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 61.9207ms
+2026-04-06 07:59:16.689 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 125.6579ms
+2026-04-06 07:59:16.742 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-06 07:59:16.780 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 38.3045ms
+2026-04-06 07:59:52.556 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/Auth/login - application/json 48
+2026-04-06 07:59:52.581 +05:30 [INF] CORS policy execution failed.
+2026-04-06 07:59:52.583 +05:30 [INF] Request origin https://localhost:7252 does not have permission to access the resource.
+2026-04-06 07:59:52.737 +05:30 [INF] Executing endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 07:59:52.773 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Student_Management_System.Models.LoginRequest) on controller AuthController (Student_Management_System).
+2026-04-06 07:59:55.796 +05:30 [INF] Executed DbCommand (67ms) [Parameters=[@__request_Username_0='?' (Size = 4000), @__request_Password_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[id], [a].[Password], [a].[Username]
+FROM [Admins] AS [a]
+WHERE [a].[Username] = @__request_Username_0 AND [a].[Password] = @__request_Password_1
+2026-04-06 07:59:55.966 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 07:59:55.980 +05:30 [INF] Executed action AuthController.Login (Student_Management_System) in 3198.7009ms
+2026-04-06 07:59:55.982 +05:30 [INF] Executed endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 07:59:56.004 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/Auth/login - 200 null application/json; charset=utf-8 3448.4218ms
+2026-04-06 08:00:32.096 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 08:00:32.180 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 08:00:32.188 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 08:00:32.196 +05:30 [INF] Fetching students
+2026-04-06 08:00:32.294 +05:30 [INF] Executed DbCommand (38ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 08:00:32.346 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 08:00:32.369 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 177.8649ms
+2026-04-06 08:00:32.373 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 08:00:32.376 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 280.8527ms
+2026-04-06 08:09:06.836 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 08:09:06.864 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 08:09:06.866 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 08:09:06.870 +05:30 [INF] Fetching students
+2026-04-06 08:09:07.459 +05:30 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 08:09:07.464 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 08:09:07.467 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 597.1445ms
+2026-04-06 08:09:07.480 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 08:09:07.483 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 647.8133ms
+2026-04-06 08:25:14.490 +05:30 [INF] User profile is available. Using 'C:\Users\sneha\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-06 08:25:15.314 +05:30 [INF] Now listening on: https://localhost:7252
+2026-04-06 08:25:15.316 +05:30 [INF] Now listening on: http://localhost:5150
+2026-04-06 08:25:15.628 +05:30 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-06 08:25:15.630 +05:30 [INF] Hosting environment: Development
+2026-04-06 08:25:15.632 +05:30 [INF] Content root path: C:\Study\StudentManagementSystem\API\Student_Management_System
+2026-04-06 08:25:16.927 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/index.html - null null
+2026-04-06 08:25:17.763 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/index.html - 200 null text/html;charset=utf-8 853.8723ms
+2026-04-06 08:25:17.831 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-06 08:25:17.831 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/_vs/browserLink - null null
+2026-04-06 08:25:17.845 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_framework/aspnetcore-browser-refresh.js - 200 13786 application/javascript; charset=utf-8 15.5089ms
+2026-04-06 08:25:18.458 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/_vs/browserLink - 200 null text/javascript; charset=UTF-8 627.6157ms
+2026-04-06 08:25:18.556 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - null null
+2026-04-06 08:25:18.618 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 62.8482ms
+2026-04-06 08:25:37.436 +05:30 [INF] Request starting HTTP/2 POST https://localhost:7252/api/Auth/login - application/json 48
+2026-04-06 08:25:37.451 +05:30 [INF] CORS policy execution failed.
+2026-04-06 08:25:37.453 +05:30 [INF] Request origin https://localhost:7252 does not have permission to access the resource.
+2026-04-06 08:25:37.676 +05:30 [INF] Executing endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 08:25:37.751 +05:30 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature Microsoft.AspNetCore.Mvc.IActionResult Login(Student_Management_System.Models.LoginRequest) on controller AuthController (Student_Management_System).
+2026-04-06 08:25:45.700 +05:30 [INF] Executed DbCommand (62ms) [Parameters=[@__request_Username_0='?' (Size = 4000), @__request_Password_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[id], [a].[Password], [a].[Username]
+FROM [Admins] AS [a]
+WHERE [a].[Username] = @__request_Username_0 AND [a].[Password] = @__request_Password_1
+2026-04-06 08:25:45.942 +05:30 [INF] Executing OkObjectResult, writing value of type '<>f__AnonymousType0`1[[System.String, System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 08:25:45.971 +05:30 [INF] Executed action AuthController.Login (Student_Management_System) in 8210.1309ms
+2026-04-06 08:25:45.974 +05:30 [INF] Executed endpoint 'AuthController.Login (Student_Management_System)'
+2026-04-06 08:25:45.988 +05:30 [INF] Request finished HTTP/2 POST https://localhost:7252/api/Auth/login - 200 null application/json; charset=utf-8 8552.3952ms
+2026-04-06 08:26:10.156 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 08:26:10.304 +05:30 [INF] Executing endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 08:26:10.316 +05:30 [INF] Route matched with {action = "GetAll", controller = "StudentManagementSystem"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAll() on controller Student_Management_System.Controllers.StudentManagementSystemController (Student_Management_System).
+2026-04-06 08:26:10.325 +05:30 [INF] Fetching students
+2026-04-06 08:26:10.428 +05:30 [INF] Executed DbCommand (39ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Age], [s].[Course], [s].[CreatedDate], [s].[Email], [s].[Name]
+FROM [Students] AS [s]
+2026-04-06 08:26:10.485 +05:30 [INF] Executing OkObjectResult, writing value of type 'Student_Management_System.Models.ApiResponse`1[[System.Collections.Generic.List`1[[Student_Management_System.Models.Domain.Student, Student_Management_System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=8.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]'.
+2026-04-06 08:26:10.531 +05:30 [INF] Executed action Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System) in 209.5346ms
+2026-04-06 08:26:10.535 +05:30 [INF] Executed endpoint 'Student_Management_System.Controllers.StudentManagementSystemController.GetAll (Student_Management_System)'
+2026-04-06 08:26:10.541 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 200 null application/json; charset=utf-8 384.7806ms
+2026-04-06 08:33:33.996 +05:30 [INF] Request starting HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 08:33:34.049 +05:30 [INF] CORS policy execution successful.
+2026-04-06 08:33:34.078 +05:30 [INF] Request finished HTTP/2 OPTIONS https://localhost:7252/api/StudentManagementSystem - 204 null null 100.225ms
+2026-04-06 08:33:34.084 +05:30 [INF] Request starting HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - null null
+2026-04-06 08:33:34.098 +05:30 [INF] CORS policy execution successful.
+2026-04-06 08:33:34.249 +05:30 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenExpiredException: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '06-04-2026 02:13:18', Current time (UTC): '06-04-2026 03:03:34'.
+   at Microsoft.IdentityModel.Tokens.Validators.ValidateLifetime(Nullable`1 notBefore, Nullable`1 expires, SecurityToken securityToken, TokenValidationParameters validationParameters)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateTokenPayloadAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ValidateJWSAsync(JsonWebToken jsonWebToken, TokenValidationParameters validationParameters, BaseConfiguration configuration)
+2026-04-06 08:33:34.525 +05:30 [INF] Bearer was not authenticated. Failure message: IDX10223: Lifetime validation failed. The token is expired. ValidTo (UTC): '06-04-2026 02:13:18', Current time (UTC): '06-04-2026 03:03:34'.
+2026-04-06 08:33:34.549 +05:30 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-04-06 08:33:34.582 +05:30 [INF] AuthenticationScheme: Bearer was challenged.
+2026-04-06 08:33:34.585 +05:30 [INF] Request finished HTTP/2 GET https://localhost:7252/api/StudentManagementSystem - 401 0 null 501.0989ms

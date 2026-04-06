@@ -1,0 +1,60 @@
+<div class="container">
+
+  <div *ngIf="!isLoggedIn" class="card">
+    <h2>Login</h2>
+
+    <input [(ngModel)]="username" placeholder="Username" class="input" />
+    <input [(ngModel)]="password" placeholder="Password" type="password" class="input" />
+
+    <button (click)="login()" class="btn primary">Login</button>
+  </div>
+
+  <div *ngIf="isLoggedIn" class="card">
+    <div class="header">
+      <h2>Student Management</h2>
+      <button (click)="logout()" class="btn danger">Logout</button>
+    </div>
+
+    <h3>Add Student</h3>
+
+    <div class="form">
+      <input [(ngModel)]="student.name" placeholder="Name" class="input" />
+      <input [(ngModel)]="student.email" placeholder="Email" class="input" />
+      <input [(ngModel)]="student.age" type="number" placeholder="Age" class="input" />
+      <input [(ngModel)]="student.course" placeholder="Course" class="input" />
+      <input [(ngModel)]="student.createdDate" type="date" class="input" />
+
+  <button (click)="saveStudent()" class="btn success">
+    {{ student.id ? 'Update' : 'Add' }}
+  </button>
+</div>
+    <h3>Students List</h3>
+
+    <table>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Age</th>
+        <th>Course</th>
+        <th>Created Date</th>
+        <th>Action</th>
+      </tr>
+
+      <tr *ngFor="let s of students">
+        <td>{{s.name}}</td>
+        <td>{{s.email}}</td>
+        <td>{{s.age}}</td>
+        <td>{{s.course}}</td>
+        <td>{{s.createdDate | date}}</td>
+
+    <td>
+      <button (click)="editStudent(s)" class="btn primary small">Edit</button>
+        
+          <button (click)="deleteStudent(s.id)" class="btn danger small">Delete</button>
+        </td>
+      </tr>
+    </table>
+
+  </div>
+
+</div>
