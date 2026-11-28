@@ -1,52 +1,111 @@
-# Student Management System - UI (Angular)
+# Student Management System – Backend API
 
 ## Description
-This is the frontend application built using Angular for the Student Management System. It interacts with the ASP.NET Core Web API to perform CRUD operations on student data.
+
+The backend of the Student Management System is developed using ASP.NET Core Web API (.NET 8). It provides RESTful APIs for managing student records with JWT-based authentication and authorization.
 
 ## Features
-- View all students
-- Add new student
-- Update student details
-- Delete student
-- API integration with backend
-- Basic UI for user interaction
+
+- Student CRUD operations
+- JWT Authentication and Authorization
+- Entity Framework Core for database operations
+- SQL Server / LocalDB integration
+- Repository Pattern
+- Service Layer
+- Global Exception Handling using Middleware
+- Application Logging
 
 ## Tech Stack
-- Angular
-- TypeScript
-- HTML, CSS
-- Bootstrap (if used)
-- HTTP Client (for API calls)
+
+- C#
+- ASP.NET Core Web API (.NET 8)
+- Entity Framework Core 8
+- SQL Server
+- JWT Bearer Authentication
+- Serilog / Built-in Logging
+- Swagger / OpenAPI
 
 ## Prerequisites
-- Node.js installed
-- Angular CLI installed
 
-## Setup Instructions
-1. Clone the repository
-2. Navigate to the UI project folder
-3. Install dependencies:
-   npm install
-4. Run the application:
-   ng serve
-5. Open browser:
-   http://localhost:4200
+- .NET 8 SDK
+- SQL Server or SQL Server LocalDB
+- Visual Studio 2022 or VS Code
 
-## API Configuration
-- Update the API base URL in environment.ts file:
-  Example:
-  http://localhost:7252/api/StudentManagementSystem
-- Note:The endpoint uses ASP.NET Core default routing where the word "Controller" is automatically removed from the controller name.
+## Getting Started
 
-## Project Structure
-- Components (UI logic)
-- Services (API calls)
-- Models (data structure)
+### 1. Navigate to the API Directory
 
-## How it Works
-- Angular UI sends HTTP requests to the backend API
-- API processes the request and returns response
-- UI displays the data to the user
+```bash
+cd API/Student_Management_System
+```
+
+### 2. Configure Environment Variables
+
+Configure the following environment variables for JWT authentication.
+
+**Windows (Command Prompt):**
+
+```cmd
+setx JWT__Key "your-secret-key"
+setx JWT__Issuer "your-issuer"
+setx JWT__Audience "your-audience"
+```
+
+**Linux/macOS (Bash):**
+
+```bash
+export JWT__Key="your-secret-key"
+export JWT__Issuer="your-issuer"
+export JWT__Audience="your-audience"
+```
+
+Restart your terminal or Visual Studio after setting environment variables on Windows.
+
+Never commit actual JWT secrets or credentials to GitHub.
+
+### 3. Configure Database
+
+Update the connection string in `appsettings.json` according to your SQL Server configuration.
+
+### 4. Restore Dependencies
+
+```bash
+dotnet restore
+```
+
+### 5. Run the Application
+
+```bash
+dotnet run
+```
+
+### 6. Access Swagger
+
+Open the following URL after starting the API:
+
+https://localhost:7252/swagger
+
+## API Endpoints
+
+Base URL: `https://localhost:7252`
+
+| Method | Endpoint | Description |
+|---|---|---|
+| GET | `/api/StudentManagementSystem` | Get all students |
+| POST | `/api/StudentManagementSystem` | Add a student |
+| PUT | `/api/StudentManagementSystem/{id}` | Update a student |
+| DELETE | `/api/StudentManagementSystem/{id}` | Delete a student |
+
+## Authentication
+
+- Generate a JWT token using the login API.
+- Use the generated token to access protected endpoints.
+- Include the token in the Authorization header.
+
+```http
+Authorization: Bearer <your-access-token>
+```
 
 ## Author
+
 Sneha Ghosh
