@@ -10,6 +10,7 @@ using Student_Management_System.Repositories.Implementation;
 using Student_Management_System.Services.Interface;
 using Student_Management_System.CustomMiddleware;
 using Student_Management_System.Services.Implementation;
+using Microsoft.AspNetCore.Builder;
 
 Log.Logger = new LoggerConfiguration()
     .MinimumLevel.Information()
@@ -88,7 +89,7 @@ builder.Services.AddCors(options =>
 var app = builder.Build();
 
 app.UseMiddleware<GlobalExceptionHandler>();
-
+app.UseMiddleware<RequestLoggingMiddleware>();
 app.UseSwagger();
 app.UseSwaggerUI();
 

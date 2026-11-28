@@ -1,0 +1,92 @@
+# Build files
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+
+# Visual Studio Code
+.vscode/
+
+# Visual Studio
+.vs/
+**/.vs/
+
+# .NET Build files
+**/bin/
+**/obj/
+
+# Visual Studio
+.vs/
+**/.vs/
+*.user
+*.suo
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Dotnet CLI
+*.dbmdl
+*.dotCover
+
+# NuGet packages
+*.nupkg
+**/packages/*
+!**/packages/build/
+!**/packages/repositories.config
+
+# Azure publish settings
+PublishProfiles/
+
+# User secrets
+secrets.json
+
+# Application configuration
+**/appsettings.json
+**/appsettings.*.json
+
+# User secrets
+secrets.json
+
+# Application logs
+API/Student_Management_System/Logs/
+**/Logs/
+**/Logger/
+*.log
+
+# Local database files
+*.mdf
+*.ldf
+
+# Configuration files
+appsettings.json
+appsettings.*.json
+
+
+# Angular
+**/node_modules/
+**/dist/
+**/.angular/
+
+# Environment files
+.env
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Rider
+.idea/
+
+# ReSharper
+*.DotSettings.user
+
+# IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db

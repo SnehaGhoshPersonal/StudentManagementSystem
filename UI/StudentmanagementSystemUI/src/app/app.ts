@@ -4,15 +4,18 @@ import { CommonModule } from '@angular/common';
 
 import { Student } from './Services/student';
 import { Auth } from './Services/auth';
+import { Observable,map,pipe } from 'rxjs';
+import { ProgressBar } from './Reusable/progress-bar/progress-bar';
+import { Tabs } from "./Reusable/tabs/tabs";
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [CommonModule, FormsModule],
+  imports: [CommonModule, FormsModule, ProgressBar, Tabs],
   templateUrl: './app.html',
   styleUrls: ['./app.css']
 })
 export class App {
-
+  studentTabs: string[]=["Student Details","Course Details","Student Progress"];
   students: any[] = [];
 
   username = '';
@@ -123,6 +126,42 @@ resetForm() {
   if (this.student.createdDate) {
     this.student.createdDate = this.student.createdDate.split('T')[0];
   }
+}
+
+myObservable =new Observable((obs)=>{
+  obs.next([1,2,3,4,5]);
+});
+data:any[]=[];
+GetAsyncData(){
+  this.myObservable.subscribe((val:any)=>{
+    this.data=val;
+  });
+}
+
+myObservableStream =new Observable((observer)=>{
+  observer.next(1);
+  observer.next(2);
+  observer.next(3);
+  observer.next(4);
+  observer.next(5);
+});
+dataStream:any[]=[];
+GetAsyncDataStream(){
+  this.myObservable.subscribe((val:any)=>{
+    this.dataStream.push=val;
+  });
+  
+}
+convertedObservable=this.myObservable.pipe(map((val:any)=>{
+  return val*5;
+}))
+observableMethod(){
+this.studentService.getData();
+}
+
+currentTab:string='';
+onTabChange(tabName:string){
+  this.currentTab=tabName;
 }
 
 }
